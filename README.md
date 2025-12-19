@@ -3,44 +3,7 @@
 This project is a containerized Flask application connected to a PostgreSQL database.  
 The setup follows modern best practices and demonstrates a clean, scalable backend architecture with Docker-based deployment.
 
----
 
-## Project Structure
-
-flask_postgres_app/
-│
-├── app/
-│ ├── init.py
-│ ├── config.py
-│ ├── models.py
-│ └── routes.py
-│
-├── Dockerfile
-├── docker-compose.yml
-├── requirements.txt
-└── README.md
-
-
----
-
-
-## Features
-
-- Flask backend application
-- PostgreSQL database container
-- SQLAlchemy ORM
-- Multi-container environment using Docker Compose
-- Clean project structure suitable for extension
-- Simple API endpoint for demonstration
-
----
-
-## Running the Application
-
-### 1. Make sure Docker is installed  
-https://www.docker.com/get-started/
-
-### 2. Build and start the containers:
 
 ```bash
 docker-compose up --build
